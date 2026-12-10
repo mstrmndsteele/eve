@@ -2,6 +2,7 @@ packages:
   - apps/*
   - apps/fixtures/*
   - apps/frameworks/*
+  - apps/templates/*
   - e2e/fixtures/*
   - packages/*
 
